@@ -1,7 +1,7 @@
 ```
 {
   "name": "Giovanni Cruz",
-  "role": "Web3 Full Stack Developer",
+  "role": "Backend Software Engineer",
   "greeting": "Hi, welcome to my profile!"
   "location": "Brazil"
 }
