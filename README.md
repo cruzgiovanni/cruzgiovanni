@@ -12,19 +12,19 @@
 ### ⚡ Main Tech Stack
 
 #### 💻 Languages
-[![Languages](https://skillicons.dev/icons?i=solidity,ts,js,python)](https://skillicons.dev)
-
-#### 🖥 Frontend
-[![Frontend](https://skillicons.dev/icons?i=nextjs,react,tailwind,vite,)](https://skillicons.dev)
+[![Languages](https://skillicons.dev/icons?i=java,ts,solidity)](https://skillicons.dev)
 
 #### ⚙ Backend
-[![Backend](https://skillicons.dev/icons?i=bun,elysia,nodejs,jest)](https://skillicons.dev)
+[![Backend](https://skillicons.dev/icons?i=spring,hibernate,maven,bun,nodejs,elysia,jest)](https://skillicons.dev)
 
 #### 🗄 Databases & ORM
-[![Databases](https://skillicons.dev/icons?i=postgresql,prisma,mongodb,supabase)](https://skillicons.dev)  
+[![Databases](https://skillicons.dev/icons?i=postgresql,mongodb,prisma,supabase)](https://skillicons.dev)  
 
 #### 🚀 DevOps & Cloud
 [![DevOps](https://skillicons.dev/icons?i=docker,githubactions,aws,vercel,git,github)](https://skillicons.dev)
+
+#### 🖥 Frontend
+[![Frontend](https://skillicons.dev/icons?i=nextjs,react,tailwind,vite,)](https://skillicons.dev)
 
 ---
 
