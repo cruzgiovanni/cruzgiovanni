@@ -12,7 +12,7 @@
 ### ⚡ Main Tech Stack
 
 #### 💻 Languages
-[![Languages](https://skillicons.dev/icons?i=java,ts,solidity,rust)](https://skillicons.dev)
+[![Languages](https://skillicons.dev/icons?i=rust,ts,java,solidity)](https://skillicons.dev)
 
 #### ⚙ Backend
 [![Backend](https://skillicons.dev/icons?i=spring,hibernate,maven,bun,nodejs,elysia,jest)](https://skillicons.dev)
