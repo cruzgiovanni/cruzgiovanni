@@ -2,7 +2,7 @@
 {
   "name": "Giovanni Cruz",
   "role": "Backend Software Engineer",
-  "greeting": "Hi, welcome to my profile!"
+  "greeting": "Hi, welcome to my profile!",
   "location": "Brazil"
 }
 ```
